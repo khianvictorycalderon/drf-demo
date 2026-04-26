@@ -1,8 +1,14 @@
 # Django REST Framework Demo
 Uses a built in REST APIs path with router without manually having to code each views individually.
 
-## Preview
-![Preview](preview.png)
+# API Endpoints
+
+- GET    ` /api/books/` → list all books  
+- POST   `/api/books/` → create a book  
+- GET    `/api/books/{id}/` → retrieve a single book  
+- PUT    `/api/books/{id}/` → update a book (full update)  
+- PATCH  `/api/books/{id}/` → update a book (partial update)  
+- DELETE `/api/books/{id}/` → delete a book  
 
 ## Setup
 1. Clone this repository by running `git clone https://github.com/khianvictorycalderon/drf-demo.git`
