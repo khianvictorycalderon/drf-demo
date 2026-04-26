@@ -37,6 +37,11 @@ Uses a built in REST APIs path with router without manually having to code each 
     Change the `7000` if the port is used already or don't have permission for that port.
 6. To create another app, just run `python manage.py startapp <app-name>` or `py manage.py startapp <app-name>`, example: `py manage.py startapp myapp`
 
+## Admin Access
+- Create a superuser first by running `py/python manage.py createsuperuser`.
+- You will be asked to provide credentials information, fill it out.
+- Then go to `/admin` of where django is hosted and login there.
+
 ## Prerequisites:
 Install the following first (globally) if you haven't installed it yet:
 - `pip install django django-cors-headers djangorestframework`
